@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lootd – Privacy Policy</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0c0c0c;
+      --surface: #161616;
+      --border: #2a2a2a;
+      --text: #e8e8e8;
+      --muted: #888;
+      --accent: #ffffff;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Syne', sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    /* Grain overlay */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.6;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 80px 32px 120px;
+    }
+
+    header {
+      margin-bottom: 72px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 48px;
+    }
+
+    .logo {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      font-size: clamp(36px, 6vw, 56px);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+
+    .meta {
+      font-family: 'DM Mono', monospace;
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+
+    section {
+      margin-bottom: 56px;
+    }
+
+    h2 {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 20px;
+      font-family: 'DM Mono', monospace;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    h2::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    p {
+      font-size: 15px;
+      color: #c8c8c8;
+      margin-bottom: 16px;
+      font-weight: 400;
+    }
+
+    ul {
+      list-style: none;
+      margin-bottom: 16px;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: #c8c8c8;
+      padding: 8px 0 8px 20px;
+      position: relative;
+      border-bottom: 1px solid #1a1a1a;
+    }
+
+    ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--muted);
+      font-family: 'DM Mono', monospace;
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    .highlight-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid #fff;
+      padding: 20px 24px;
+      margin: 24px 0;
+      font-size: 14px;
+      color: #c8c8c8;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+      transition: border-color 0.2s;
+    }
+
+    a:hover { border-color: var(--accent); }
+
+    footer {
+      margin-top: 80px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="logo">Lootd</div>
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective date: March 30, 2026 &nbsp;·&nbsp; Version 1.0</div>
+    </header>
+
+    <section>
+      <h2>Overview</h2>
+      <p>Lootd ("we", "our", or "us") is a game tracking application that lets you log, rate, and review video games. This Privacy Policy explains what information we collect, how we use it, and your rights regarding your data.</p>
+      <p>By using Lootd, you agree to the practices described in this policy. If you do not agree, please do not use the app.</p>
+    </section>
+
+    <section>
+      <h2>Information We Collect</h2>
+      <p>We collect the following information when you create an account or use Lootd:</p>
+      <ul>
+        <li>Email address — used for account creation and authentication</li>
+        <li>Username — a display name you choose, visible to other users</li>
+        <li>Game activity — games you log, ratings, reviews, and lists you create</li>
+        <li>Profile information — optional profile picture and bio you provide</li>
+        <li>Device information — device type and operating system for technical support</li>
+      </ul>
+      <p>We do not collect your real name, phone number, physical address, or payment card details.</p>
+    </section>
+
+    <section>
+      <h2>How We Use Your Information</h2>
+      <ul>
+        <li>To provide and operate the Lootd service</li>
+        <li>To authenticate your account via email, Google Sign In, or Apple Sign In</li>
+        <li>To display your game activity, reviews, and lists to other users</li>
+        <li>To send transactional emails (e.g. email confirmation, password reset)</li>
+        <li>To improve the app based on usage patterns</li>
+        <li>To process in-app subscription payments via Apple App Store</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Third-Party Services</h2>
+      <p>Lootd uses the following third-party services, each with their own privacy policies:</p>
+      <ul>
+        <li><strong>Supabase</strong> — database and authentication infrastructure</li>
+        <li><strong>Google Sign In</strong> — optional social authentication</li>
+        <li><strong>Apple Sign In</strong> — optional social authentication</li>
+        <li><strong>IGDB (Twitch)</strong> — game data and metadata</li>
+        <li><strong>Apple App Store</strong> — in-app subscription payments</li>
+      </ul>
+      <p>We do not sell your personal information to any third party.</p>
+    </section>
+
+    <section>
+      <h2>In-App Purchases</h2>
+      <p>Lootd offers optional premium subscriptions processed entirely through the Apple App Store. We do not directly collect or store your payment information. All billing is handled by Apple and subject to Apple's Privacy Policy.</p>
+    </section>
+
+    <section>
+      <h2>Data Retention & Deletion</h2>
+      <p>You can delete your account at any time from the Account Settings screen within the app. Upon deletion, your account and all associated data — including your game logs, reviews, and profile — are permanently removed from our systems.</p>
+      <div class="highlight-box">
+        To delete your account: open Lootd → Profile → Account Settings → Delete Account.
+      </div>
+    </section>
+
+    <section>
+      <h2>Children's Privacy</h2>
+      <p>Lootd is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will delete it promptly.</p>
+    </section>
+
+    <section>
+      <h2>Security</h2>
+      <p>We use industry-standard security practices including encrypted data transmission (HTTPS), secure authentication tokens, and row-level security on our database. However, no method of transmission over the internet is 100% secure.</p>
+    </section>
+
+    <section>
+      <h2>Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. We will notify you of significant changes by updating the effective date above. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>If you have questions or concerns about this Privacy Policy, please contact us:</p>
+      <p><a href="mailto:dahimi099@gmail.com">dahimi099@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <span>Lootd · Privacy Policy</span>
+      <span>Last updated: March 30, 2026</span>
+    </footer>
+
+  </div>
+</body>
+</html>
